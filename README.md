@@ -1,16 +1,13 @@
-## Hi there 👋
+## Welcome! 
 
-<!--
-**Cyclespx/cyclespx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- I'm **Ammaar**, and my pronouns are He/Him.
+- I am studying Computer Science at UIC and am presently set to graduate in 2028.
+- Currently, I'm working on a game in Godot using C# called **Myrtus**, a third person factory building game.
+- I've previously worked on plugins for Minecraft servers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have experience in C#, C, Kotlin, Java, Javascript, and HTML.
+
+I also do pixel art in my free time, including for my own projects!
+
+
